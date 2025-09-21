@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beli Asuransi Kesehatan</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo"><i class='bx bx-shield'></i> Asuransiskem</a>
+    <nav class="navbar" id="navbar">
+      <a href="index.html">Home</a>
+      <a href="history.html" id="nav-history">Histori</a>
+      <a href="#" id="nav-logout">Logout</a>
+    </nav>
+    <div class="bx bx-menu" id="menu-icon"></div>
+  </header>
+
+  <section class="form-section">
+    <form id="buyHealthForm" class="form-card">
+      <h2>Formulir Pembelian Asuransi Kesehatan</h2>
+
+      <label>Nama:</label>
+      <input type="text" id="healthName" required>
+
+      <label>Tanggal Lahir:</label>
+      <input type="date" id="healthDob" required>
+
+      <label>Pekerjaan:</label>
+      <input type="text" id="healthJob" required>
+
+      <label>Perokok?</label>
+      <select id="healthSmoke">
+        <option value="0">Tidak</option>
+        <option value="1">Ya</option>
+      </select>
+
+      <label>Riwayat Hipertensi?</label>
+      <select id="healthHip">
+        <option value="0">Tidak</option>
+        <option value="1">Ya</option>
+      </select>
+
+      <label>Riwayat Diabetes?</label>
+      <select id="healthDia">
+        <option value="0">Tidak</option>
+        <option value="1">Ya</option>
+      </select>
+
+      <button type="button" class="btn" id="calcHealthPremium">Hitung Premi</button>
+      <p id="healthPremiumText" class="message"></p>
+
+      <button type="button" class="btn" id="toCheckoutHealth">Lanjut Checkout</button>
+      <p id="healthMessage" class="message"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

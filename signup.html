@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up - Asuransiskem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sign Up</h1>
+  </header>
+  <main>
+    <form id="signupForm">
+      <label>Nama Lengkap:</label>
+      <input type="text" id="fullName" required>
+
+      <label>Email:</label>
+      <input type="email" id="signupEmail" required>
+
+      <label>Password:</label>
+      <input type="password" id="signupPassword" required>
+
+      <label>Konfirmasi Password:</label>
+      <input type="password" id="confirmPassword" required>
+
+      <label>No. HP:</label>
+      <input type="text" id="phoneNumber" required>
+
+      <button type="submit">Sign Up</button>
+    </form>
+    <p>Sudah punya akun? <a href="login.html">Login</a></p>
+    <p id="signupMessage" class="message"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beli Asuransi Jiwa</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo"><i class='bx bx-shield'></i> Asuransiskem</a>
+    <nav class="navbar" id="navbar">
+      <a href="index.html">Home</a>
+      <a href="history.html" id="nav-history">Histori</a>
+      <a href="#" id="nav-logout">Logout</a>
+    </nav>
+    <div class="bx bx-menu" id="menu-icon"></div>
+  </header>
+
+  <section class="form-section">
+    <form id="buyLifeForm" class="form-card">
+      <h2>Formulir Pembelian Asuransi Jiwa</h2>
+
+      <label>Nama:</label>
+      <input type="text" id="lifeName" required>
+
+      <label>Tanggal Lahir:</label>
+      <input type="date" id="lifeDob" required>
+
+      <label>Nilai Pertanggungan:</label>
+      <input type="number" id="lifeSum" required>
+
+      <button type="button" class="btn" id="calcLifePremium">Hitung Premi</button>
+      <p id="lifePremiumText" class="message"></p>
+
+      <button type="button" class="btn" id="toCheckoutLife">Lanjut Checkout</button>
+      <p id="lifeMessage" class="message"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
