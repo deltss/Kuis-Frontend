@@ -16,8 +16,8 @@ body {
   top: 0;
   left: 0;
   width: 100%;
-  padding: 15px 30px;
-  background: #007bff;
+  padding: 20px 30px;
+  background: #107755;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -62,7 +62,7 @@ body {
     position: absolute;
     top: 60px;
     right: -100%;
-    background: #007bff;
+    background: #107755;
     flex-direction: column;
     width: 200px;
     padding: 20px;
@@ -95,7 +95,7 @@ main, section, .form-section {
 .form-card h2 {
   margin-bottom: 15px;
   text-align: center;
-  color: #007bff;
+  color: #107755;
 }
 
 .form-card label {
